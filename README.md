@@ -1,9 +1,5 @@
-<!-- Workspace artwork from https://github.com/hackwithdev/pixelartgifs -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/4b2e233b-d247-4076-9850-17e16f9a6862">
-    <img src="https://github.com/user-attachments/assets/b78eb541-830d-483e-aa67-d2153e9ea25f" width="100%" alt="A pixel art workspace that changes from day to night with your theme">
-  </picture>
+  <a href="https://github.com/LuckyMan5110"><img src="https://avatars.githubusercontent.com/u/98742466?v=4" width="25%" alt=""><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:101929,65:112842,100:293353&amp;height=285&amp;text=%26lt%3BCodeChef%20%2F%26gt%3B&amp;fontColor=68EAFF&amp;fontSize=88&amp;fontAlignY=41&amp;desc=%40LuckyMan5110&amp;descSize=38&amp;descAlignY=71&amp;fontFamily=monospace" width="75%" alt="CodeChef · @LuckyMan5110"></a>
 </p>
 
 <h1 align="center">Hello from my desk&nbsp;<img src="https://api.iconify.design/fluent-emoji/waving-hand.svg?width=36" width="36" alt="👋"></h1>
