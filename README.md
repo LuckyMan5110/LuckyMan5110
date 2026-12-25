@@ -10,9 +10,9 @@
 </p>
 
 <p align="center">
-  <a href="#what-i-build"><img alt="Projects" src="https://img.shields.io/badge/Projects-6D4BC3?style=for-the-badge"></a>
-  <a href="#my-toolkit"><img alt="Toolkit" src="https://img.shields.io/badge/Toolkit-206AA5?style=for-the-badge"></a>
-  <a href="#how-i-work"><img alt="Process" src="https://img.shields.io/badge/Process-087F77?style=for-the-badge"></a>
+  <a href="https://github.com/LuckyMan5110#user-content-what-i-build"><img alt="Projects" src="https://img.shields.io/badge/Projects-6D4BC3?style=for-the-badge"></a>
+  <a href="https://github.com/LuckyMan5110#user-content-my-toolkit"><img alt="Toolkit" src="https://img.shields.io/badge/Toolkit-206AA5?style=for-the-badge"></a>
+  <a href="https://github.com/LuckyMan5110#user-content-how-i-work"><img alt="Process" src="https://img.shields.io/badge/Process-087F77?style=for-the-badge"></a>
 </p>
 
 <h2 align="center">What I build</h2>
@@ -80,15 +80,25 @@ flowchart LR
 <h2 align="center">My toolkit</h2>
 
 <p align="center">
-  <img alt="OpenAI API" src="https://img.shields.io/badge/OpenAI%20API-0E756F?style=flat-square">
-  <img alt="Anthropic API" src="https://img.shields.io/badge/Anthropic%20API-AA5236?style=flat-square">
-  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-484196?style=flat-square">
-  <img alt="RAG" src="https://img.shields.io/badge/RAG-185C96?style=flat-square">
+  <a href="https://developers.openai.com/api/docs"><img alt="OpenAI API" src="https://img.shields.io/badge/OpenAI%20API-0E756F?style=flat-square"></a>
+  <a href="https://platform.claude.com/docs/en/api/overview"><img alt="Anthropic API" src="https://img.shields.io/badge/Anthropic%20API-AA5236?style=flat-square"></a>
+  <a href="https://docs.langchain.com/oss/python/langchain/overview"><img alt="LangChain" src="https://img.shields.io/badge/LangChain-484196?style=flat-square"></a>
+  <a href="https://aws.amazon.com/what-is/retrieval-augmented-generation/"><img alt="RAG" src="https://img.shields.io/badge/RAG-185C96?style=flat-square"></a>
 </p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,angular,tailwind,vercel" alt="TypeScript, React, Next.js, Angular, Tailwind CSS, Vercel">
-  <img src="https://skillicons.dev/icons?i=python,nodejs,postgres,supabase,docker,githubactions" alt="Python, Node.js, PostgreSQL, Supabase, Docker, GitHub Actions">
+  <a href="https://www.typescriptlang.org/docs/"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript"></a>
+  <a href="https://react.dev/learn"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React"></a>
+  <a href="https://nextjs.org/docs"><img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js"></a>
+  <a href="https://angular.dev/overview"><img src="https://skillicons.dev/icons?i=angular" width="48" height="48" alt="Angular"></a>
+  <a href="https://tailwindcss.com/docs/installation/using-vite"><img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind CSS"></a>
+  <a href="https://vercel.com/docs"><img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel"></a>
+  <a href="https://docs.python.org/3/"><img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python"></a>
+  <a href="https://nodejs.org/learn/getting-started/introduction-to-nodejs"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js"></a>
+  <a href="https://www.postgresql.org/docs/"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL"></a>
+  <a href="https://supabase.com/docs"><img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" alt="Supabase"></a>
+  <a href="https://docs.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker"></a>
+  <a href="https://docs.github.com/en/actions"><img src="https://skillicons.dev/icons?i=githubactions" width="48" height="48" alt="GitHub Actions"></a>
 </p>
 
 <details align="center">
