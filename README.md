@@ -1,6 +1,6 @@
 # Hi 👋
 
-## AI / Full-Stack Developer | 1-+ Years of Experience
+## AI / Full-Stack Developer | 10+ Years of Experience
 
 I am a full-stack developer focused on building AI-powered web applications, SaaS platforms, dashboards, automation tools, and production-ready business systems.
 
@@ -58,7 +58,7 @@ A full-stack dashboard with authentication, user roles, database management, and
 
 ## Experience
 
-I have 9+ years of experience building web applications, business platforms, internal tools, and AI-powered products for startups and businesses.
+I have 10+ years of experience building web applications, business platforms, internal tools, and AI-powered products for startups and businesses.
 
 My work includes:
 
