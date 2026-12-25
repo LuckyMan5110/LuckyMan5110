@@ -1,12 +1,12 @@
 <p align="center">
-  <a href="https://github.com/LuckyMan5110"><img src="https://avatars.githubusercontent.com/u/98742466?v=4" width="25%" alt=""><img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:101929,65:112842,100:293353&amp;height=285&amp;text=%26lt%3BCodeChef%20%2F%26gt%3B&amp;fontColor=68EAFF&amp;fontSize=88&amp;fontAlignY=41&amp;desc=%40LuckyMan5110&amp;descSize=38&amp;descAlignY=71&amp;fontFamily=monospace" width="75%" alt="CodeChef · @LuckyMan5110"></a>
+  <img src="https://i.postimg.cc/6Wpx2Qvz/Code-Chef-Software-AI-Engineer.png" width="100%" alt="CodeChef — Software &amp; AI Engineer">
 </p>
 
 <h1 align="center">Hello from my desk&nbsp;<img src="https://api.iconify.design/fluent-emoji/waving-hand.svg?width=36" width="36" alt="👋"></h1>
 
 <p align="center">
-  I’m an <strong>AI &amp; full-stack developer</strong> with <strong>10+ years</strong> of experience building for the web.<br>
-  I build SaaS platforms and internal tools that help teams spend less time on repetitive work.
+  I’m a <strong>Software &amp; AI Engineer</strong> with <strong>10+ years</strong> of experience building web applications.<br>
+  I build SaaS platforms and AI tools for document search, customer support, and workflow automation.
 </p>
 
 <p align="center">
@@ -107,8 +107,9 @@ flowchart LR
 <h2 align="center">How I work</h2>
 
 <p align="center">
-  I design the interface, build the APIs and database, and handle cloud deployment.<br>
-  I share progress as I go and stay involved after launch to fix issues and improve performance.
+  I design the interface, build the APIs and database, and deploy the software to the cloud.<br>
+  For AI features, I check whether the answers match the source material and when a person should step in.<br>
+  I share progress throughout development and stay involved after launch to fix issues and improve performance.
 </p>
 
 <p align="center">
