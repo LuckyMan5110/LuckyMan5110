@@ -1,53 +1,66 @@
-<h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&amp;color=0:13B3C5,16:175595,50:0D245B,84:253EA8,100:7D5ADD&amp;height=198&amp;text=AI%20%26amp%3B%20Full-Stack%20Developer&amp;fontSize=55&amp;fontColor=FFFFFF&amp;fontAlignY=42&amp;desc=SaaS%20platforms%20%20%C2%B7%20%20Internal%20tools%20%20%C2%B7%20%20Automation&amp;descSize=23&amp;descAlignY=66" width="100%" alt="AI &amp; Full-Stack Developer · SaaS platforms, internal tools, and automation">
-</h1>
+<!-- Workspace artwork from https://github.com/hackwithdev/pixelartgifs -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/user-attachments/assets/4b2e233b-d247-4076-9850-17e16f9a6862">
+    <img src="https://github.com/user-attachments/assets/b78eb541-830d-483e-aa67-d2153e9ea25f" width="100%" alt="A pixel art workspace that changes from day to night with your theme">
+  </picture>
+</p>
+
+<h1 align="center">Hello from my desk&nbsp;<img src="https://api.iconify.design/fluent-emoji/waving-hand.svg?width=36" width="36" alt="👋"></h1>
 
 <p align="center">
-  I’ve spent <strong>10+ years building web applications</strong> for startups and businesses.<br>
-  I build AI features that help teams search documents, answer questions, and automate routine work.
+  I’m an <strong>AI &amp; full-stack developer</strong> with <strong>10+ years</strong> of experience building for the web.<br>
+  I build SaaS platforms and internal tools that help teams spend less time on repetitive work.
 </p>
 
 <p align="center">
-  <a href="#what-i-build">Projects</a> ·
-  <a href="#ai-in-practice">AI example</a> ·
-  <a href="#tech-stack">Stack</a> ·
-  <a href="#how-i-work">Approach</a>
+  <a href="#what-i-build"><img alt="Projects" src="https://img.shields.io/badge/Projects-6D4BC3?style=for-the-badge"></a>
+  <a href="#my-toolkit"><img alt="Toolkit" src="https://img.shields.io/badge/Toolkit-206AA5?style=for-the-badge"></a>
+  <a href="#how-i-work"><img alt="Process" src="https://img.shields.io/badge/Process-087F77?style=for-the-badge"></a>
 </p>
 
-## What I build
+<h2 align="center">What I build</h2>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <img src="https://api.iconify.design/ph/chat-circle-dots-duotone.svg?color=%230D9488&amp;width=36" width="36" height="36" alt=""><br>
-      <strong>Support chatbots</strong><br>
-      Customers get answers in chat based on the company’s own help articles.
+    <td width="50%" align="center" valign="top">
+      <img src="https://api.iconify.design/fluent-emoji/robot.svg?width=64" width="64" alt=""><br>
+      <strong>Support assistants</strong><br>
+      Give customers answers in chat using the guides your team already writes.
     </td>
-    <td width="50%" valign="top">
-      <img src="https://api.iconify.design/ph/file-magnifying-glass-duotone.svg?color=%232582DE&amp;width=36" width="36" height="36" alt=""><br>
+    <td width="50%" align="center" valign="top">
+      <img src="https://api.iconify.design/fluent-emoji/books.svg?width=64" width="64" alt=""><br>
       <strong>Document Q&amp;A</strong><br>
-      Teams ask questions about uploaded files to find a clause, a date, or a policy.
+      Upload a contract, ask “When can we renew?” and find the relevant clause.
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <img src="https://api.iconify.design/ph/identification-card-duotone.svg?color=%238B5CF6&amp;width=36" width="36" height="36" alt=""><br>
-      <strong>Résumé analysis</strong><br>
-      Candidates see how their résumé matches a job posting and what to revise.
+    <td width="50%" align="center" valign="top">
+      <img src="https://api.iconify.design/fluent-emoji/memo.svg?width=64" width="64" alt=""><br>
+      <strong>Résumé reviews</strong><br>
+      Compare a résumé with a job posting and see which experience to highlight.
     </td>
-    <td width="50%" valign="top">
-      <img src="https://api.iconify.design/ph/squares-four-duotone.svg?color=%234F7DEA&amp;width=36" width="36" height="36" alt=""><br>
+    <td width="50%" align="center" valign="top">
+      <img src="https://api.iconify.design/fluent-emoji/bar-chart.svg?width=64" width="64" alt=""><br>
       <strong>SaaS dashboards</strong><br>
-      Admins manage accounts, permissions, and payments from a single dashboard.
+      Manage billing, invite team members, and control who can access each feature.
     </td>
   </tr>
 </table>
 
-## AI in practice
+<details align="center">
+<summary><strong>See how the AI assistant works</strong></summary>
+<div align="left">
 
-> If I switch plans today, when does the change take effect?
+> If I switch plans today, when does the new price take effect?
 
-A support chatbot might find an article about *how* to switch plans. Before it replies, it needs to check whether the article also says *when* the change takes effect.
+A help article might explain *how* to change plans without saying *when* the new price applies. That distinction matters when someone is about to spend money.
+
+Here’s how I’d handle that question with **retrieval-augmented generation (RAG)**.
+
+1. **Index the guides.** Split help articles into passages and save each passage with its source and embedding.
+2. **Find the policy.** Use vector search to match “switch plans” with related phrases like “subscription changes.”
+3. **Check the date.** If the policy gives a clear answer, draft a reply with a link to the source. If it doesn’t, send the question and the relevant articles to a support agent so the customer doesn’t have to start over.
 
 ```mermaid
 flowchart LR
@@ -65,34 +78,45 @@ flowchart LR
     class H human
 ```
 
-<details>
-<summary><strong>How I’d build this with RAG</strong></summary>
-
-I’d use **retrieval-augmented generation (RAG)** to ground the reply in the company’s help articles.
-
-1. **Index the help articles.** Split each article into passages and store an embedding alongside the text and its source.
-2. **Find the relevant policy.** Use vector search to match “switch plans” with passages about “subscription changes,” even when the wording differs.
-3. **Check the evidence.** Ask the model to identify the sentence that establishes the effective date. If it finds one, draft a reply with a link to the article. Otherwise, pass the question and the retrieved passages to a support agent.
-
+</div>
 </details>
 
-## Tech stack
+<h2 align="center">My toolkit</h2>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,angular,tailwind" alt="TypeScript, JavaScript, React, Next.js, Angular, Tailwind CSS">
+<p align="center">
+  <img alt="OpenAI API" src="https://img.shields.io/badge/OpenAI%20API-0E756F?style=flat-square">
+  <img alt="Anthropic API" src="https://img.shields.io/badge/Anthropic%20API-AA5236?style=flat-square">
+  <img alt="LangChain" src="https://img.shields.io/badge/LangChain-484196?style=flat-square">
+  <img alt="RAG" src="https://img.shields.io/badge/RAG-185C96?style=flat-square">
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,react,nextjs,angular,tailwind,vercel" alt="TypeScript, React, Next.js, Angular, Tailwind CSS, Vercel">
   <img src="https://skillicons.dev/icons?i=python,nodejs,postgres,supabase,docker,githubactions" alt="Python, Node.js, PostgreSQL, Supabase, Docker, GitHub Actions">
 </p>
 
+<details align="center">
+<summary><strong>View the full tech stack</strong></summary>
+
 | Area | Tools and technologies |
 | :--- | :--- |
-| **AI** | `OpenAI API` `Anthropic API` `LangChain` `Embeddings` `Vector search` |
+| **AI** | `OpenAI API` `Anthropic API` `LangChain` `AI agents` `RAG` `Embeddings` `Vector search` |
 | **Frontend** | `React` `Next.js` `Angular` `TypeScript` `JavaScript` `HTML` `CSS` `Tailwind CSS` |
 | **Backend** | `Python` `Node.js` `Express.js` `REST APIs` |
 | **Data** | `PostgreSQL` `Supabase` `Prisma` |
 | **Delivery** | `Docker` `GitHub Actions` `CI/CD` `Vercel` `Netlify` |
 
-## How I work
+</details>
 
-I design responsive interfaces, build the APIs and databases behind them, and handle cloud deployment. I keep clients updated throughout development and stay involved after launch to fix issues and improve performance.
+<h2 align="center">How I work</h2>
 
-I’m especially interested in **AI agents** that automate workflows across multiple tools and APIs.
+<p align="center">
+  I design the interface, build the APIs and database, and handle cloud deployment.<br>
+  I share progress as I go and stay involved after launch to fix issues and improve performance.
+</p>
+
+<p align="center">
+  <img src="https://api.iconify.design/fluent-emoji/hot-beverage.svg?width=42" width="42" alt=""><br>
+  <strong>Have a project in mind?</strong><br>
+  Tell me about one task your team would love to stop doing by hand.
+</p>
